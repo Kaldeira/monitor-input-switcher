@@ -35,9 +35,9 @@ Assim voce pode criar um bat ou alguma automação com esse aplicativo.
 
 ## Requisitos
 
-- Windows;
-- Monitor compatível com DDC/CI;
-- DDC/CI habilitado no menu do monitor;
+- Windows
+- Monitor compatível com DDC/CI
+- DDC/CI habilitado no menu do monitor
 - Conexão de vídeo que permita comunicação DDC/CI.
 
 Nem todos os monitores ou adaptadores suportam esse recurso. Os valores disponíveis podem variar de acordo com o fabricante e o modelo do monitor.
@@ -55,3 +55,5 @@ x64\Release\ddc monitor.exe
 ## Licença
 
 Este projeto ainda não possui uma licença definida.
+
+“Este projeto foi inspirado no aplicativo ControlMyMonitor.”
